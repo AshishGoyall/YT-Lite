@@ -5,6 +5,7 @@ import {uploadOnCloudinary} from "../utils/cloudinary.js"
 import { ApiResponse } from "../utils/ApiResponse";
 
 const registerUser = asynchandler(async (req,res)=>{
+
     // get user details from frontend
     // validation - not empty
     // check if user already exists: username, email
@@ -15,7 +16,6 @@ const registerUser = asynchandler(async (req,res)=>{
     // check for user creation
     // return res
     const {fullname, email,username, password}=req.body
-    console.log("email: ", email);
 
     if (
         [fullname, email, username, password].some((field) => field?.trim() === "")
