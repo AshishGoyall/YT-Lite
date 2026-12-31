@@ -239,6 +239,7 @@ const refreshAccessToken = asyncHandler(async (req, res) => {
 export {
     registerUser,
     loginUser,
-    logoutUser
+    logoutUser,
+    refreshAccessToken
     
 }
